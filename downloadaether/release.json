@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "base": "https://github.com/roshan-dileep/roshandileep.dev/releases/download/aether-v1.0.0/",
+  "dmg": {
+    "file": "Aether-Mac.dmg",
+    "bytes": 399704825,
+    "sha256": "e6c0fc9f6be7d5dbc97eb183310291427dfc07d73ad9c38baacb3746b313d983"
+  },
+  "zip": {
+    "file": "Aether-Mac.zip",
+    "bytes": 385489327,
+    "sha256": "ee328c18862f5fe918722b7543535a6e68df45cdc1c22b42123f98403efa6071"
+  }
+}
